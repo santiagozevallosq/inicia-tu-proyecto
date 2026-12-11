@@ -27,7 +27,7 @@ Descarga o clona este repositorio. Copia la carpeta completa [`skills/inicia-tu-
 
 Abre una sesión en tu proyecto. En Codex puedes invocarla con `$inicia-tu-proyecto`; en Claude Code, con `/inicia-tu-proyecto`. También puedes pedirle al agente que use la skill por su nombre.
 
-> Usa inicia-tu-proyecto. Quiero crear una web que calcule el costo de un pedido de impresión. La cantidad de páginas determina si se aplica un descuento. Ayúdame a definir las reglas y preparar los archivos de arranque.
+> Usa inicia-tu-proyecto. Quiero crear una landing page para mi estudio de diseño, con un formulario de contacto que valide el correo y el largo del mensaje. Ayúdame a definir las reglas y preparar los archivos de arranque.
 
 Puedes adjuntar bocetos, datos de ejemplo o código existente. Si falta una regla que cambia el resultado, la skill te pide aclararla. Cuando tiene suficiente información, prepara estos archivos en tu proyecto:
 
@@ -38,7 +38,7 @@ Puedes adjuntar bocetos, datos de ejemplo o código existente. Si falta una regl
 | `CLAUDE.md` | Carga las mismas reglas en Claude Code. |
 | `memory.md` | Registra decisiones, avances comprobados y el próximo paso. |
 
-El primer uso deja el proyecto listo para revisar el plan y construir por partes. Mira el [ejemplo de un cotizador de impresión](examples/cotizador.md) para ver cómo una regla se traduce en pruebas concretas.
+El primer uso deja el proyecto listo para revisar el plan y construir por partes. Mira el [ejemplo de una landing page con formulario de contacto](examples/landing.md) para ver cómo una regla se traduce en pruebas concretas.
 
 ## Contribuciones
 
