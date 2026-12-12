@@ -2,6 +2,15 @@
 
 Una [Agent Skill](https://agentskills.io/specification) que convierte una idea de software en los Markdown que necesita un agente de código para empezar. Sirve para proyectos nuevos y para retomar un prototipo que ya tiene archivos.
 
+El repositorio incluye dos skills:
+
+| Skill | Para qué proyectos |
+| --- | --- |
+| [`inicia-tu-proyecto`](skills/inicia-tu-proyecto/) | Webs, aplicaciones, juegos, CLI o automatizaciones. |
+| [`inicia-tu-proyecto-datos`](skills/inicia-tu-proyecto-datos/) | Proyectos de datos en Python o R: obtener datos (dataset, web scraping o API), limpiarlos, analizarlos y publicar sus visualizaciones. Genera además `datos.md` y propone la estructura del repositorio. Mira el [ejemplo de precios de laptops](examples/precios-laptops.md). |
+
+Para instalar la de datos, usa el mismo comando cambiando el nombre: `--skill inicia-tu-proyecto-datos`. El resto de esta guía describe `inicia-tu-proyecto`; la de datos se usa igual.
+
 ## Instalación rápida
 
 Desde la raíz de tu proyecto, con Node.js y npm disponibles, ejecuta:
